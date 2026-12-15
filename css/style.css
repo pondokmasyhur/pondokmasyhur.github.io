@@ -296,18 +296,17 @@ a:hover { color: var(--orange-ink); }
 .eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: .6em;
+  gap: .55em;
   font-size: .78rem;
   font-weight: 700;
   letter-spacing: .16em;
   text-transform: uppercase;
   margin: 0 0 1.1em;
 }
-.eyebrow::before {
-  content: "";
-  width: 28px;
-  height: 2px;
-  background: currentColor;
+.eyebrow svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
 }
 .hero .eyebrow { color: var(--orange-soft); }
 .hero h1 { color: var(--cream); margin-bottom: .35em; }
